@@ -2,9 +2,7 @@ class Solution {
     public int uniquePathsWithObstacles(int[][] og) {
         int r=og.length;
         int c=og[0].length;
-        if (og[0][0] == 1 || og[r - 1][c - 1] == 1) {
-            return 0;
-        }
+        
         int [][] dp=new int [r][c];
         for(int i=0;i<r;i++){
             if (og[i][0]==1){
