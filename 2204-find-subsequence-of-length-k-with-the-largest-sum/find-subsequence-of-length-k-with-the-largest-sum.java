@@ -16,7 +16,6 @@ class Solution {
         for (int i = 0; i < k; i++) {
             arr[i] = nums[indices[i]];
         }
-
         return arr;
     }
 }
